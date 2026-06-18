@@ -68,7 +68,7 @@ erDiagram
 | Collection | Purpose | Example Fields |
 |------------|---------|----------------|
 | `users` | Store user accounts | name, email, password, role |
-| `products` | Store product catalog | name, description, price, category, image, color |
+| `products` | Store product catalog | name, description, price, category, image |
 | `orders` | Store order records | user_email, product_name, quantity |
 | `cart` | Store shopping cart items | user_email, product_name, quantity |
 

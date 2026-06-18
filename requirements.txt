@@ -1,20 +1,17 @@
-#python
+##python -m venv .venv# python stuff
 passlib[bcrypt]
 pymongo
 python-dotenv
 
-#backend
+# backend
 fastapi
 uvicorn
 jinja2
 python-multipart
 
-#observability
-logfire
-logfire[fastapi]
 
-#AI
-pydantic-ai-slim[tavily]
+# ai stuff
+nest-asyncio
 pydantic-ai
 groq
-nest-asyncio
+pydantic-ai-slim[tavily]
